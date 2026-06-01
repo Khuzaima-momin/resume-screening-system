@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Resume Screening System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <h1>🚀 AI Resume Screening System</h1>
+
+        <p class="subtitle">
+            Smart Candidate Ranking Using Machine Learning
+        </p>
+
+    </div>
+
+    <form action="/screen"
+          method="POST"
+          enctype="multipart/form-data">
+
+        <div class="form-group">
+
+            <label>
+                📋 Job Description
+            </label>
+
+            <textarea
+                name="job"
+                placeholder="Paste the complete job description here..."
+                required></textarea>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>
+                📁 Upload Resume Dataset
+            </label>
+
+            <input
+                type="file"
+                name="file"
+                accept=".csv"
+                required>
+
+            <small>
+                Supported Format: CSV
+            </small>
+
+        </div>
+
+        <button type="submit">
+            🔍 Analyze Candidates
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+
+</html>
